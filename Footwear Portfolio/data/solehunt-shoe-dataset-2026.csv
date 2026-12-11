@@ -1,0 +1,217 @@
+slug,brand,name,category,year,msrp_usd,current_low_usd,weight_g,heel_drop_mm,heel_stack_mm,forefoot_stack_mm,midsole_hardness_hc,energy_return_pct,toebox_width_mm,breathability_score,outsole_grip_score,flexibility_score,sustainability_pct
+nike-pegasus-41,Nike,Pegasus 41,road-running,2024,130,115,284,10,33,23,28,64,92,74,81,62,20
+asics-gel-nimbus-26,ASICS,Gel-Nimbus 26,road-running,2024,160,148,295,10,40,30,22,58,95,71,78,55,15
+brooks-ghost-16,Brooks,Ghost 16,road-running,2024,140,128,268,12,36,24,30,61,94,78,82,68,18
+saucony-ride-17,Saucony,Ride 17,road-running,2024,140,129,256,8,34,26,29,67,91,80,79,72,22
+hoka-clifton-9,Hoka,Clifton 9,road-running,2024,145,132,246,5,36,31,20,60,96,79,76,65,10
+new-balance-880v14,New Balance,880 v14,road-running,2024,135,122,280,10,33,23,31,62,93,76,83,66,16
+on-cloudsurfer-7,On,Cloudsurfer 7,road-running,2024,170,156,258,8,35,27,26,68,91,82,77,71,25
+adidas-ultraboost-23,Adidas,Ultraboost 23,road-running,2023,190,145,302,10,34,24,25,72,93,77,80,63,30
+salomon-speedcross-6,Salomon,Speedcross 6,trail-running,2023,140,125,310,10,29,19,38,54,88,65,96,45,8
+hoka-speedgoat-5,Hoka,Speedgoat 5,trail-running,2023,155,142,298,4,32,28,25,56,100,68,90,52,12
+brooks-cascadia-17,Brooks,Cascadia 17,trail-running,2024,130,118,316,8,28,20,36,50,96,70,88,50,14
+nike-lebron-21,Nike,LeBron 21,basketball,2024,200,185,460,0,32,32,35,65,108,55,88,40,10
+nike-kd16,Nike,KD 16,basketball,2024,160,148,384,0,28,28,32,70,104,62,90,50,12
+adidas-ae-1,Adidas,AE 1,basketball,2024,150,135,370,0,27,27,33,68,106,65,87,52,15
+new-balance-tw2,New Balance,TWO WXY v4,basketball,2024,130,118,352,0,26,26,34,62,105,68,85,55,18
+adidas-samba-og,Adidas,Samba OG,sneakers,2024,100,100,330,5,18,13,45,40,88,55,72,70,5
+nike-air-force-1-07,Nike,Air Force 1 '07,sneakers,2024,110,95,420,6,22,16,42,45,100,50,75,60,8
+new-balance-574,New Balance,574,sneakers,2024,90,80,360,8,24,16,38,48,97,60,76,65,12
+vans-old-skool,Vans,Old Skool,sneakers,2024,70,65,340,3,16,13,50,35,95,58,82,75,6
+converse-chuck-70,Converse,Chuck 70,sneakers,2024,95,85,380,2,15,13,52,30,100,62,74,80,5
+nike-metcon-9,Nike,Metcon 9,gym-training,2024,130,118,328,4,20,16,48,44,90,70,85,50,12
+reebok-nano-x4,Reebok,Nano X4,gym-training,2024,140,125,310,4,19,15,45,46,92,72,83,54,15
+adidas-adipower-weightlifting,Adidas,Adipower 3,gym-training,2023,200,185,450,20,30,10,90,15,95,45,92,10,10
+salomon-x-ultra-4-gtx,Salomon,X Ultra 4 GTX,hiking,2023,165,149,360,11,28,17,40,50,98,62,91,48,10
+merrell-moab-3-gtx,Merrell,Moab 3 GTX,hiking,2023,140,128,388,12,29,17,42,46,100,60,89,46,12
+keen-targhee-iii-mid,KEEN,Targhee III Mid WP,hiking,2024,165,148,480,14,30,16,44,42,110,58,87,40,15
+hoka-bondi-8,Hoka,Bondi 8,walking,2024,165,148,294,4,39,35,18,58,99,72,74,65,10
+new-balance-990v6,New Balance,990 v6,walking,2024,200,188,370,8,22,14,38,52,96,68,80,60,20
+skechers-gowalk-7,Skechers,Go Walk 7,walking,2024,75,65,228,6,26,20,24,55,100,78,72,78,14
+nike-mercurial-vapor-16-elite-fg,Nike,Mercurial Vapor 16 Elite FG,football,2024,275,249,180,0,12,12,55,70,86,78,90,85,15
+adidas-predator-24-elite-fg,Adidas,Predator 24 Elite FG,football,2024,280,252,210,0,13,13,50,65,90,72,88,80,18
+nike-tiempo-legend-10-elite-ag,Nike,Tiempo Legend 10 Elite AG,football,2024,220,198,248,0,14,14,48,60,94,68,85,78,12
+nike-air-zoom-vapor-11,Nike,Air Zoom Vapor 11,tennis,2024,130,118,306,0,22,22,36,64,92,74,88,55,14
+asics-gel-resolution-9,ASICS,Gel-Resolution 9,tennis,2024,150,138,362,0,23,23,32,60,96,70,86,52,16
+caterpillar-second-shift-steel-toe,Caterpillar,Second Shift Steel Toe,work-safety,2024,100,88,680,16,30,14,55,30,105,45,90,30,8
+skechers-d-lites-work-alloy-toe,Skechers,D'Lites Work Alloy Toe,work-safety,2024,90,78,420,10,26,16,40,42,104,62,85,45,12
+new-balance-928v3,New Balance,928 v3,wide-orthopaedic,2024,165,148,390,12,28,16,36,46,106,65,82,50,14
+brooks-adrenaline-gts-24,Brooks,Adrenaline GTS 24,wide-orthopaedic,2024,140,128,282,12,34,22,32,60,96,76,82,60,20
+dansko-professional-clog,Dansko,Professional Clog,healthcare,2024,140,128,440,18,34,16,38,40,106,42,86,30,10
+hoka-bondi-sr,Hoka,Bondi SR,healthcare,2024,175,158,308,4,38,34,20,56,100,70,94,62,12
+new-balance-fresh-foam-1080v13,New Balance,Fresh Foam 1080 v13,road-running,2024,165,149,288,8,38,30,21,62,97,78,80,60,18
+mizuno-wave-rider-27,Mizuno,Wave Rider 27,road-running,2024,130,118,262,12,35,23,33,60,90,76,80,65,14
+asics-gel-kayano-31,ASICS,Gel-Kayano 31,road-running,2024,160,144,298,10,38,28,28,61,94,72,80,55,16
+nike-vaporfly-3,Nike,Vaporfly 3,road-running,2024,250,235,187,8,40,32,18,87,88,82,74,70,20
+adidas-adizero-adios-pro-3,Adidas,Adizero Adios Pro 3,road-running,2023,250,220,192,8,39,31,20,84,90,80,72,72,18
+hoka-mach-6,Hoka,Mach 6,road-running,2024,130,118,222,5,34,29,24,72,94,83,78,70,12
+merrell-moab-speed-2,Merrell,Moab Speed 2,trail-running,2024,130,116,292,8,27,19,34,56,96,72,86,56,16
+on-cloudultra-2,On,Cloudultra 2,trail-running,2024,175,158,296,6,31,25,26,65,96,74,88,58,22
+new-balance-2002r,New Balance,2002R,sneakers,2024,150,135,344,8,24,16,36,50,96,65,78,62,14
+puma-suede-classic,Puma,Suede Classic XXI,sneakers,2024,65,55,310,4,17,13,48,35,90,52,70,72,6
+adidas-stan-smith,Adidas,Stan Smith,sneakers,2024,90,75,298,6,20,14,44,38,92,58,74,68,15
+timberland-6-inch-premium,Timberland,6-Inch Premium Boot,boots,2024,198,175,680,14,28,14,50,35,104,40,82,35,20
+dr-martens-1460,Dr. Martens,1460 Boot,boots,2024,180,160,740,12,26,14,52,30,106,38,78,32,12
+chelsea-boot-thursday-captain,Thursday Boot Co,Captain Chelsea,boots,2024,199,199,520,18,30,12,46,38,98,46,80,40,18
+nike-revolution-7-gs,Nike,Revolution 7 (GS),kids,2024,55,48,210,8,25,17,34,50,88,72,80,72,25
+new-balance-996-kids,New Balance,996 v2 Kids,kids,2024,65,56,230,8,22,14,38,46,94,68,78,66,18
+skechers-s-lights-kids,Skechers,S-Lights Twinkle Toes,kids,2024,50,42,220,6,22,16,36,44,96,70,75,74,12
+under-armour-tribase-reign-6,Under Armour,TriBase Reign 6,gym-training,2024,110,98,298,4,18,14,46,42,92,72,88,52,14
+saucony-kinvara-14,Saucony,Kinvara 14,gym-training,2024,110,98,218,4,30,26,28,68,94,84,78,76,20
+columbia-redmond-v3-wp,Columbia,Redmond V3 WP,hiking,2024,100,88,342,10,26,16,42,44,98,58,84,50,14
+scarpa-zodiac-plus-gtx,Scarpa,Zodiac Plus GTX,hiking,2024,280,255,510,12,32,20,46,40,96,55,94,36,12
+asics-gel-contend-9,ASICS,Gel-Contend 9,walking,2024,65,58,262,10,27,17,32,50,94,74,78,66,16
+merrell-jungle-moc-2,Merrell,Jungle Moc 2,walking,2024,85,75,318,8,24,16,36,46,102,66,82,70,14
+timberland-pro-powertrain-sport,Timberland Pro,Powertrain Sport Alloy Toe,work-safety,2024,120,105,380,10,24,14,42,44,102,70,88,48,16
+adidas-adizero-ubersonic-4,Adidas,Adizero Ubersonic 4,tennis,2024,130,115,284,0,21,21,34,62,90,76,85,60,16
+hoka-arahi-7,Hoka,Arahi 7,wide-orthopaedic,2024,145,132,252,5,33,28,26,62,96,78,76,64,14
+crocs-bistro-clog,Crocs,Bistro Clog,healthcare,2024,55,48,280,12,28,16,22,48,108,46,91,70,18
+brooks-adrenaline-gts-23,Brooks,Adrenaline GTS 23,road-running,2023,140,118,298,12,36,24,30,59,94,74,82,58,18
+saucony-guide-16,Saucony,Guide 16,road-running,2023,140,122,276,8,34,26,32,64,93,76,80,62,22
+asics-metaspeed-sky-paris,ASICS,Metaspeed Sky+ Paris,road-running,2024,290,265,186,8,40,32,17,89,88,81,72,72,18
+saucony-endorphin-pro-3,Saucony,Endorphin Pro 3,road-running,2023,225,198,192,8,39,31,19,85,90,80,74,71,20
+saucony-cohesion-16,Saucony,Cohesion 16,road-running,2024,65,55,288,8,28,20,34,48,93,72,78,66,14
+new-balance-fresh-foam-680v8,New Balance,Fresh Foam 680 v8,road-running,2024,75,65,274,8,28,20,32,50,94,74,78,68,16
+brooks-revel-6,Brooks,Revel 6,road-running,2024,100,88,248,8,30,22,28,58,92,78,80,70,18
+asics-gel-pulse-14,ASICS,Gel-Pulse 14,road-running,2023,80,68,274,10,30,20,30,50,92,74,78,66,14
+on-cloudmonster-2,On,Cloudmonster 2,road-running,2024,170,152,278,8,38,30,22,70,96,80,76,64,24
+new-balance-860v14,New Balance,860 v14,road-running,2024,135,118,300,10,36,26,34,58,95,72,80,58,16
+salomon-sense-ride-5,Salomon,Sense Ride 5,trail-running,2024,135,120,274,8,28,20,32,60,94,74,88,60,14
+merrell-trail-glove-7,Merrell,Trail Glove 7,trail-running,2023,120,104,224,0,18,18,42,46,100,82,86,90,18
+inov8-trailfly-g-270,Inov-8,Trailfly G 270,trail-running,2024,160,140,270,6,29,23,30,62,96,74,96,62,16
+asics-gel-trabuco-12,ASICS,Gel-Trabuco 12,trail-running,2024,130,112,294,10,30,20,34,54,96,70,88,54,16
+saucony-peregrine-14,Saucony,Peregrine 14,trail-running,2024,140,124,286,4,26,22,36,58,96,72,92,58,20
+la-sportiva-tx4-trail,La Sportiva,TX4 GTX,trail-running,2024,175,155,390,6,22,16,44,42,90,58,96,42,10
+adidas-don-issue-6,Adidas,D.O.N. Issue #6,basketball,2024,120,105,360,0,26,26,32,66,106,68,86,56,18
+puma-mb03,Puma,MB.03,basketball,2024,150,130,420,0,30,30,30,62,108,62,86,48,14
+under-armour-curry-11,Under Armour,Curry 11,basketball,2024,160,142,380,0,29,29,28,70,104,68,90,52,16
+jordan-why-not-6,Jordan,Why Not .6,basketball,2024,130,112,390,0,28,28,32,66,106,66,88,54,14
+adidas-harden-vol-8,Adidas,Harden Vol. 8,basketball,2024,140,120,370,0,27,27,30,68,106,66,88,54,16
+converse-all-star-pro-bb,Converse,All Star Pro BB,basketball,2024,130,112,410,0,28,28,32,64,108,66,86,50,18
+puma-clyde-all-pro,Puma,Clyde All-Pro,basketball,2024,110,95,350,0,26,26,30,62,106,70,84,58,16
+nike-kd-17,Nike,KD 17,basketball,2024,165,148,376,0,29,29,30,72,104,68,92,52,14
+new-balance-minimus-tr,New Balance,Minimus TR v3,gym-training,2024,100,88,222,4,17,13,40,48,94,82,84,86,20
+puma-fuse-2,Puma,Fuse 2.0,gym-training,2024,100,88,310,4,19,15,44,44,92,72,84,56,16
+inov8-f-lite-g-300,Inov-8,F-Lite G 300,gym-training,2024,150,132,300,3,17,14,46,48,96,74,92,60,14
+adidas-powerlift-5,Adidas,Powerlift 5,gym-training,2023,100,88,380,15,25,10,80,20,96,52,90,15,12
+five-ten-freerider,Five Ten,Freerider,gym-training,2024,120,104,380,2,16,14,52,30,96,56,98,60,12
+merrell-moab-3-mid,Merrell,Moab 3 Mid WP,hiking,2023,150,132,430,12,30,18,42,44,102,58,89,42,12
+hoka-anacapa-2-gtx,Hoka,Anacapa 2 GTX,hiking,2024,185,165,368,5,30,25,28,52,98,60,88,52,14
+oboz-bridger-mid-bdry,Oboz,Bridger Mid BDry,hiking,2024,145,125,442,12,30,18,42,44,100,58,88,42,16
+lowa-renegade-gtx-mid,Lowa,Renegade GTX Mid,hiking,2024,235,210,480,14,32,18,44,42,98,56,92,38,14
+danner-trail-2650-gtx,Danner,Trail 2650 GTX,hiking,2024,195,170,348,8,26,18,36,50,98,60,90,56,12
+brooks-addiction-walker-2,Brooks,Addiction Walker 2,walking,2024,130,112,380,14,28,14,36,44,98,62,84,48,16
+hoka-transport,Hoka,Transport,walking,2024,140,124,298,4,34,30,24,56,98,72,78,62,14
+vionic-walk-classic,Vionic,Walk Classic,walking,2024,130,112,340,10,26,16,34,48,100,68,80,54,14
+ecco-soft-7-sneaker,Ecco,Soft 7 Sneaker,walking,2024,150,132,318,8,22,14,36,48,96,62,78,60,20
+rockport-total-motion-sport,Rockport,Total Motion Sport,walking,2024,120,102,330,12,24,12,38,46,96,62,78,58,14
+new-balance-928v3-walking,New Balance,928 v3 Walker,walking,2024,155,138,395,12,28,16,38,44,108,64,82,46,14
+timberland-pro-boondock,Timberland Pro,PRO Boondock Composite Toe,work-safety,2024,200,178,620,14,32,18,44,36,106,48,92,32,14
+red-wing-iron-ranger-8111,Red Wing,Iron Ranger 8111,work-safety,2024,340,320,760,16,32,16,52,28,104,38,84,28,16
+wolverine-overpass-6-composite-toe,Wolverine,Overpass 6 Composite Toe WP,work-safety,2024,150,128,540,12,28,16,42,38,106,52,88,36,14
+dr-martens-2295-steel-toe,Dr. Martens,2295 Steel Toe Boot,work-safety,2024,165,145,720,12,26,14,50,30,108,38,82,28,10
+keen-utility-atlanta-cool,KEEN Utility,Atlanta Cool ESD,work-safety,2024,140,122,420,10,26,16,38,42,110,68,92,44,16
+new-balance-626v2-work,New Balance,626 v2 Work,work-safety,2024,85,72,380,8,26,18,36,44,98,66,88,50,16
+skechers-work-relaxed-fit-soft-stride,Skechers,Work Relaxed Fit Soft Stride,work-safety,2024,80,68,360,8,24,16,36,46,104,68,86,50,14
+cat-excavator-superlite-steel-toe,Caterpillar,Excavator Superlite Steel Toe,work-safety,2024,110,94,460,10,26,16,42,40,104,66,90,46,14
+new-balance-327,New Balance,327,sneakers,2024,100,85,310,8,22,14,40,44,94,62,76,65,14
+asics-gel-1130,ASICS,Gel-1130,sneakers,2024,110,92,320,10,22,12,38,45,90,62,76,62,12
+reebok-club-c-85,Reebok,Club C 85,sneakers,2024,80,68,290,6,18,12,44,38,92,60,74,68,12
+fila-disruptor-ii,Fila,Disruptor II,sneakers,2024,80,65,450,6,22,16,46,38,100,52,74,58,8
+nike-cortez-basic,Nike,Cortez Basic,sneakers,2024,85,72,310,6,20,14,42,40,94,58,74,66,10
+converse-chuck-taylor-all-star-70,Converse,Chuck Taylor All Star '70,sneakers,2024,95,82,390,2,16,14,50,32,100,60,72,78,8
+vans-authentic,Vans,Authentic,sneakers,2024,55,48,290,2,14,12,52,30,96,66,80,82,8
+new-balance-550,New Balance,550,sneakers,2024,110,95,360,8,22,14,42,44,96,60,76,60,12
+mizuno-wave-inspire-21,Mizuno,Wave Inspire 21,road-running,2024,130,112,290,12,36,24,30,60,92,74,80,58,14
+puma-velocity-nitro-3,Puma,Velocity Nitro 3,road-running,2024,120,104,252,8,33,25,26,68,92,80,78,70,18
+new-balance-fuelcell-supercomp-trainer,New Balance,FuelCell SuperComp Trainer v3,road-running,2024,175,155,234,8,40,32,22,80,94,80,76,64,18
+on-cloudstratus-3,On,Cloudstratus 3,road-running,2024,170,150,298,8,38,30,24,68,93,78,76,62,24
+saucony-triumph-22,Saucony,Triumph 22,road-running,2024,165,145,284,10,38,28,22,70,95,78,78,62,22
+scarpa-rush-trk-gtx,Scarpa,RUSH TRK GTX,trail-running,2024,210,185,318,6,27,21,34,56,94,60,94,54,12
+nike-wildhorse-8,Nike,Wildhorse 8,trail-running,2024,130,112,288,8,28,20,36,56,96,72,86,58,20
+clarks-wave2-active,Clarks,Wave2 Active,walking,2024,100,85,340,10,24,14,36,46,100,62,78,58,14
+asics-gel-noosa-tri-gs,ASICS,Gel-Noosa Tri 15 GS,kids,2024,70,60,220,10,26,16,30,54,90,76,80,68,16
+under-armour-assert-10-kids,Under Armour,Assert 10 Kids,kids,2024,55,45,200,8,24,16,34,48,90,74,78,72,20
+wilson-rush-pro-ace,Wilson,Rush Pro Ace,tennis,2024,140,122,320,0,22,22,34,60,92,74,86,56,16
+babolat-propulse-fury-all-court,Babolat,Propulse Fury All Court,tennis,2024,130,112,330,0,22,22,32,58,94,72,86,56,14
+skechers-work-sure-track-trickel,Skechers Work,Sure Track Trickel,healthcare,2024,80,68,310,8,26,18,28,50,100,68,90,68,14
+alegria-paloma-clog,Alegria,Paloma Clog,healthcare,2024,120,102,390,16,32,16,34,44,104,48,88,36,12
+new-balance-990v6-wide,New Balance,990 v6 Extra Wide,wide-orthopaedic,2024,200,185,378,8,22,14,38,52,104,68,80,60,20
+saucony-echelon-9-wide,Saucony,Echelon 9 Wide,wide-orthopaedic,2024,140,122,296,8,36,28,26,64,102,76,78,62,18
+puma-future-7-ultimate-fg,Puma,Future 7 Ultimate FG/AG,football,2024,240,215,198,0,13,13,50,68,92,76,88,82,16
+blundstone-510-original,Blundstone,510 Original Boot,boots,2024,200,185,540,14,28,14,44,36,100,44,82,38,14
+le-chameau-country-boot,Le Chameau,Country Vierzon Boot,boots,2024,225,205,820,16,32,16,48,24,108,24,86,24,16
+under-armour-hovr-sonic-6,Under Armour,HOVR Sonic 6,road-running,2024,110,95,270,8,33,25,28,64,92,78,78,68,18
+adidas-solar-glide-6,Adidas,Solar Glide 6,road-running,2024,130,112,278,10,33,23,28,66,93,76,80,64,22
+reebok-lifter-pro-4,Reebok,Lifter Pro 4,gym-training,2024,130,112,400,18,28,10,85,18,94,48,92,12,12
+keen-targhee-iii-low,KEEN,Targhee III Low WP,hiking,2024,150,132,388,12,28,16,42,44,110,60,88,48,16
+skechers-arch-fit-big-appeal,Skechers,Arch Fit Big Appeal,walking,2024,80,68,298,8,26,18,28,52,100,74,78,68,14
+new-balance-1906r,New Balance,1906R,sneakers,2024,150,130,340,8,24,16,36,50,95,62,76,60,14
+jordan-1-retro-high-og,Jordan,Air Jordan 1 Retro High OG,sneakers,2024,180,165,410,6,20,14,44,42,96,56,76,58,10
+adidas-x-crazyfast-elite-fg,Adidas,X Crazyfast.1 FG,football,2024,265,235,165,0,12,12,54,72,86,80,90,88,18
+asics-gel-kayano-walker-4,ASICS,Gel-Kayano Walker 4,wide-orthopaedic,2024,140,122,358,10,30,20,32,54,98,70,80,56,16
+nurse-mates-dove-slip-resistant,Nurse Mates,Dove Slip Resistant,healthcare,2024,85,72,320,10,26,16,30,46,102,68,90,60,12
+nike-invincible-run-3,Nike,Invincible Run 3,road-running,2023,180,160,264,9,40,31,21,67,93,70,76,52,18
+saucony-endorphin-speed-4,Saucony,Endorphin Speed 4,road-running,2024,160,148,218,8,35,27,25,74,94,82,79,65,22
+new-balance-more-v4,New Balance,Fresh Foam More v4,road-running,2023,150,130,287,8,41,33,20,62,96,68,78,50,15
+adidas-boston-12,Adidas,Adizero Boston 12,road-running,2024,140,128,228,6,35,29,26,72,92,80,82,62,20
+puma-deviate-nitro-3,Puma,Deviate NITRO 3,road-running,2024,160,148,242,8,36,28,24,73,93,78,80,58,20
+on-cloudrunner-2,On,Cloudrunner 2,road-running,2023,150,135,262,7,34,27,26,63,92,75,80,60,20
+asics-gt-2000-13,ASICS,GT-2000 13,road-running,2024,120,108,253,10,37,27,30,60,94,74,83,60,16
+hoka-gaviota-5,Hoka,Gaviota 5,road-running,2024,170,155,299,5,38,33,28,58,97,69,82,45,14
+nike-zoom-fly-6,Nike,Zoom Fly 6,road-running,2024,160,148,244,10,36,26,25,70,92,78,80,55,20
+new-balance-fuelcell-rebel-v4,New Balance,FuelCell Rebel v4,road-running,2024,140,128,212,6,32,26,24,71,93,82,78,72,20
+hoka-torrent-3,Hoka,Torrent 3,trail-running,2023,130,116,256,4,29,25,30,59,95,76,86,65,14
+altra-lone-peak-8,Altra,Lone Peak 8,trail-running,2024,140,128,264,0,25,25,32,54,102,74,84,70,18
+brooks-divide-5,Brooks,Divide 5,trail-running,2024,100,88,255,8,30,22,33,55,94,72,82,62,16
+salomon-ultra-glide-3,Salomon,Ultra Glide 3,trail-running,2024,150,135,290,8,36,28,26,63,95,72,85,58,18
+nike-pegasus-trail-5,Nike,Pegasus Trail 5,trail-running,2024,130,118,282,10,34,24,29,60,93,74,82,60,20
+nike-ja-2,Nike,Ja 2,basketball,2024,130,120,388,10,28,18,38,56,97,72,92,62,14
+nike-giannis-freak-6,Nike,Giannis Freak 6,basketball,2024,140,128,424,11,30,19,42,54,100,68,91,55,16
+jordan-luka-3,Jordan,Luka 3,basketball,2024,130,118,402,10,27,17,37,55,96,70,90,60,14
+nike-air-zoom-gt-cut-3,Nike,Air Zoom G.T. Cut 3,basketball,2024,180,165,378,9,26,17,36,62,95,74,94,68,14
+nike-dunk-low,Nike,Dunk Low,sneakers,2024,110,100,362,12,22,10,55,22,95,58,78,55,12
+adidas-gazelle-indoor,Adidas,Gazelle Indoor,sneakers,2023,110,99,284,10,20,10,52,20,93,60,72,60,16
+adidas-campus-00s,Adidas,Campus 00s,sneakers,2022,100,90,318,10,20,10,50,18,96,58,70,58,14
+new-balance-990v5,New Balance,990 v5,sneakers,2019,185,175,342,12,25,13,40,40,96,64,76,52,22
+vans-sk8-hi,Vans,Sk8-Hi,sneakers,2024,80,72,402,5,18,13,58,15,95,55,80,48,10
+nike-air-max-90,Nike,Air Max 90,sneakers,2024,130,118,388,12,26,14,45,35,95,60,74,52,14
+new-balance-1906d,New Balance,1906D,sneakers,2022,150,138,316,12,24,12,38,42,97,65,74,55,16
+adidas-forum-low,Adidas,Forum Low,sneakers,2024,100,88,292,10,20,10,50,18,93,60,72,58,16
+nike-free-metcon-5,Nike,Free Metcon 5,gym-training,2023,130,116,286,4,20,16,40,48,95,72,84,75,18
+adidas-dropset-3,Adidas,Dropset 3,gym-training,2024,130,116,290,0,22,22,58,38,98,68,88,40,20
+puma-pwrframe-2,Puma,PWRFrame 2,gym-training,2023,100,88,252,2,18,16,44,46,95,74,86,60,20
+reebok-legacy-lifter-iii,Reebok,Legacy Lifter III,gym-training,2024,220,200,528,22,38,16,72,10,99,52,92,20,12
+salomon-outpulse-mid-gtx,Salomon,OUTpulse Mid GTX,hiking,2023,180,162,424,6,28,22,38,48,95,56,88,50,18
+hoka-anacapa-low-gtx,Hoka,Anacapa Low GTX,hiking,2023,175,155,386,4,28,24,32,52,96,55,86,58,16
+brooks-caldera-7,Brooks,Caldera 7,hiking,2024,150,135,292,4,32,28,28,56,95,72,84,62,16
+asics-gel-sonoma-7-gtx,ASICS,Gel-Sonoma 7 GTX,hiking,2024,110,98,338,10,30,20,36,50,93,54,82,56,14
+on-cloudswift-3,On,Cloudswift 3,walking,2023,170,152,248,7,32,25,28,62,92,76,79,65,22
+hoka-rincon-3,Hoka,Rincon 3,walking,2022,140,125,214,5,30,25,26,65,93,80,76,68,16
+asics-gel-nimbus-lite-3,ASICS,Gel-Nimbus Lite 3,walking,2023,110,98,262,8,36,28,22,61,94,76,76,62,20
+skechers-max-cushioning-elite-2,Skechers,Max Cushioning Elite 2,walking,2023,90,78,278,10,38,28,20,58,98,74,78,60,12
+new-balance-fresh-foam-x-1080v13,New Balance,Fresh Foam X 1080 v13,walking,2023,165,148,294,6,38,32,22,64,95,74,79,57,18
+nike-phantom-gx-elite-fg,Nike,Phantom GX Elite FG,football,2023,275,248,196,8,20,12,50,35,88,70,94,72,14
+adidas-copa-pure-ii-elite-fg,Adidas,Copa Pure II Elite FG,football,2024,280,252,210,9,21,12,48,32,91,62,92,68,12
+adidas-predator-24-league-fg,Adidas,Predator 24 League FG,football,2024,100,88,248,9,22,13,48,30,91,65,88,65,12
+babolat-jet-mach-iii,Babolat,Jet Mach III,tennis,2023,130,115,292,8,24,16,42,46,93,72,88,62,14
+head-revolt-pro-4-5,Head,Revolt Pro 4.5,tennis,2023,140,124,302,8,24,16,44,44,92,70,87,60,12
+nike-air-max-sc-gs,Nike,Air Max SC GS,kids,2022,70,60,290,12,23,11,44,32,93,64,76,58,14
+asics-gt-1000-13-gs,ASICS,GT-1000 13 GS,kids,2024,65,56,238,10,30,20,32,54,94,72,80,62,14
+brooks-ghost-16-gs,Brooks,Ghost 16 GS,kids,2024,100,88,244,12,33,21,30,59,94,76,80,66,18
+new-balance-860v14-wide,New Balance,860 v14 Wide,wide-orthopaedic,2024,130,116,298,10,33,23,34,56,99,68,80,55,14
+hoka-bondi-wide,Hoka,Bondi 8 Wide,wide-orthopaedic,2023,165,148,312,4,39,35,22,56,102,68,78,50,14
+hoka-bondi-9,Hoka,Bondi 9,road-running,2024,165,149,298,4,38,34,24,62,97,72,80,48,18
+asics-superblast-2,ASICS,Superblast 2,road-running,2024,200,185,246,5,41,36,22,75,94,78,74,56,25
+saucony-guide-17,Saucony,Guide 17,road-running,2024,140,128,275,8,37,29,28,56,95,76,82,58,20
+new-balance-fresh-foam-x-1080v14,New Balance,Fresh Foam X 1080 v14,road-running,2024,165,150,279,6,38,32,22,65,96,80,78,54,22
+adidas-ultraboost-24,Adidas,Ultraboost 24,road-running,2024,190,170,313,10,33,23,21,58,94,76,78,55,30
+puma-palermo,Puma,Palermo,sneakers,2024,90,80,352,0,22,22,36,42,96,68,75,72,12
+onitsuka-tiger-mexico-66,Onitsuka Tiger,Mexico 66,sneakers,2024,90,82,360,0,18,18,42,38,90,62,72,68,10
+under-armour-curry-12,Under Armour,Curry 12,basketball,2024,160,145,380,8,28,20,32,58,94,72,88,52,15
+nobull-trainer-plus,Nobull,Trainer+,gym-training,2024,139,129,342,4,22,18,38,45,94,70,86,42,15
+salomon-x-ultra-360,Salomon,X Ultra 360,hiking,2024,165,149,375,11,30,19,36,48,92,70,90,44,18
+361-sensation-7,361°,Sensation 7,road-running,2024,120,105,282,10,32,22,30,60,95,76,80,64,12
+361-flame-3,361°,Flame 3,road-running,2024,110,95,228,8,30,22,27,68,92,82,75,74,10
+li-ning-way-of-wade-10,Li-Ning,Way of Wade 10,basketball,2024,175,155,435,9,30,21,32,60,96,68,90,46,14
+li-ning-all-city-12,Li-Ning,All City 12,basketball,2024,130,115,398,8,27,19,34,55,95,72,87,52,12
