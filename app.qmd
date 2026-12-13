@@ -1,0 +1,170 @@
+---
+title: "Footwear & Marathon Efficiency"
+subtitle: "Linking Lab Footwear Engineering (SoleHunt) to Race Outcomes (Cornell)"
+author: "Juseok Oh"
+format:
+  revealjs:
+    slide-number: true
+    scrollable: false
+    embed-resources: true
+---
+
+{=html}
+
+## Narrative: Why Footwear Engineering Matters
+
+- Modern distance running evolved rapidly with high-stack PEBA foam shoes led by the Nike Vaporfly.
+- **Shift From Minimalism:** Traditional runners relied on thin midsoles (\<25 mm) to minimize weight, whereas super-shoes pair (~40 mm) stack heights with embedded carbon plates.
+- **Objective:** Link lab-measured footwear specifications with marathon race results to evaluate how cushioning and energy return contribute to running efficiency.
+
+## Narrative: Questions We Answer
+
+1.  **Drivers of Energy Return:**
+    - Across 216 lab-tested shoes, how significant are heel stack height (mm) and midsole hardness to energy return (%)?
+2.  **Popularity Across Genders & Venues:**
+    - How rapidly did Vaporfly adoption increase across 22 major marathons 2015-2019 ?
+3.  **Cross-Sectional vs. Within-Runner Efficiency:**
+    - How much faster do athletes finish in Vaporflys compared to Traditional Runners (overall and repeat athletes)
+
+## Narrative: Reproducible Portfolio Architecture {.smaller}
+
+- **Cloud-Hosted Repository ( juseokoh/STAT440 ):**
+  - Raw CSVs and serialized .rds all in a public GitHub repository, no local files
+- **Product 1 — Interactive Shiny Dashboard (app.R):**
+  - 4 tabs (Overview, Data Explorer, Results/Findings, About the Project), 8 sidebar controls, an OpenStreetMap leaflet venue map, searchable DT tables, and reactive plotly charts.
+- **Product 2 — Quarto RevealJS Presentation (presentation.qmd):**
+  - data sources, ETL transformations, dashboard implementation
+
+## Data Description: Source 1 — SoleHunt Lab Dataset {.smaller}
+
+::::: columns
+::: {.column width="52%"}
+- **Source:** SoleHunt Running Shoe Lab Database (2026).
+- **Data Size:** 216 shoes across 14 categories and 55 brands (18 variables).
+- **Key Variables:**
+  - **Geometry:** heel_stack_mm, forefoot_stack_mm, heel_drop_mm
+  - **Physics:** midsole_hardness_hc, energy_return_pct, weight_g
+  - **Pricing:** msrp_usd, current_low_usd
+:::
+
+::: {.column width="48%"}
+| Category           | Shoes (n) | Stack Range  | Energy Return |
+|:-------------------|:---------:|:------------:|:-------------:|
+| **Road Running**   |  Focused  |   18–41 mm   |   Up to 89%   |
+| **Trail Running**  | Moderate  |   24–38 mm   |   Moderate    |
+| **Gym / Training** |  Stable   |   16–28 mm   | Firm (30+ HC) |
+| **All Categories** |  216  | 12–41 mm |  10–89%   |
+:::
+:::::
+
+## Data Description: Source 2 — Cornell Marathon Dataset {.smaller}
+
+::::: columns
+::: {.column width="52%"}
+- **Source:** Guinness et al. (Cornell University / NYT Upshot Marathon Study).
+- **Data Size:** 1,618 verified performances (Men & Women) across 22 marathons (2015–2019).
+- **Key Variables:**
+  - **Athlete & Event:** match_name, full_name, gender, marathon, date, year
+  - **Performance & Shoe:** time, time_minutes, vaporfly (TRUE vs. FALSE)
+:::
+
+::: {.column width="48%"}
+| Dimension           | Coverage                              |
+|:--------------------|:--------------------------------------|
+| **Date Span**       | 2015-01-18 to 2019-12-08              |
+| **Venues**          | 22 North American Marathons           |
+| **Divisions**       | Men & Women                           |
+| **Footwear Groups** | Nike Vaporfly vs. Traditional Runners |
+:::
+:::::
+
+## ETL Methods: Step 1 — Extracting From GitHub {.smaller}  
+
+- **Cloud-Native:** Hosted solehunt-shoe-dataset-2026.csv, men_sampled_shoe.csv, women_sampled_shoe.csv, and race_codes.csv in juseokoh/STAT440.
+- **Direct URL Loading in app.R:**
+
+r \# Load cleaned RDS files directly from GitHub shoes_clean \<- readRDS(url("<https://raw.githubusercontent.com/juseokoh/STAT440/main/shoes_clean.rds>")) marathons_linked \<- readRDS(url("<https://raw.githubusercontent.com/juseokoh/STAT440/main/marathons_linked.rds>")) marathon_map_summary \<- readRDS(url("<https://raw.githubusercontent.com/juseokoh/STAT440/main/marathon_map_summary.rds>"))
+
+## ETL Methods: Step 2 — Transforming & Feature Engineering {.smaller}
+
+- **SoleHunt Engineering Features:**
+  - stack_to_weight = round(heel_stack_mm / weight_g, 4) (cushioning per gram)
+  - discount_usd & discount_pct (street price savings vs. MSRP)
+  - cushion_tier (Low Stack \<33mm, Moderate 33–37mm, Max Stack 38mm+)
+  - is_super_shoe (energy_return_pct \>= 80 & heel_stack_mm \>= 38)
+- **Repeat-Runner Paired Delta Calculation (app.R):**
+
+r paired_runners \<- marathons_linked \|\> group_by(match_name, gender) \|\> filter(any(vaporfly) & any(!vaporfly)) \|\> summarise( trad_best_min = min(time_minutes\[!vaporfly\]), vf_best_min = min(time_minutes\[vaporfly\]), delta_min = round(vf_best_min - trad_best_min, 2), .groups = "drop" )
+
+## ETL Methods: Step 3 — Spatial Geocoding & Loading
+
+- **OpenStreetMap Geocoding (tidygeocoder):** Standardized venue names (ex. "Cal Intl Marathon" $\rightarrow$ "Sacramento, CA") and resolved all 22 marathon venues (0 unmatched coordinates)
+- **Relational Spec Join:** Attached Nike Vaporfly lab benchmarks (vaporfly == TRUE) and median traditional running shoe specs (vaporfly == FALSE) onto each race log
+- **Binary Serialization (saveRDS / readRDS):** Preserved exact R factor levels, dates, and logical types for fast dashboard loading
+
+## ETL Methods: Step 4 — Reactive Filtering in app.R
+
+- **Dynamic Server Subsetting:** Sidebar controls filter both datasets reactively and feed the KPI cards, map, DT tables, and plotly visualizations simultaneously.
+
+
+## Discovery 1: Cushioning Height vs. Energy Return {.smaller}
+
+::: callout-box
+**Physics Insight:** Across 216 lab-tested shoes, heel stack height (12–41 mm) and midsole softness (HC durometer) are significant to energy return (10–89%).
+:::
+
+- **Stack Scaling:** Higher midsole stacks provide greater vertical deformation travel, enabling higher mechanical energy return.
+- **Low-Durometer:** Softer PEBA foams (\<20 HC) sit at the higher tier (80–89% energy return), overcoming thick sluggish EVA.
+- **Interactive Exploration:** Explored in Results/Findings (plot_shoe_engineering) with correlation updates (summary_engineering).
+
+## Discovery 2: Cushioning Tiers Across Categories
+
+- **Road-Running Super-Shoes:** Max-stack road shoes (38 mm+) separate from moderate (33–37 mm) and low-stack (\<33 mm) models in energy return and stack-to-weight efficiency.
+- **Sport-Specific Design Constraints:**
+  - **Trail Running:** Caps stack height and softness to maintain a sense of groundedness. terrain.
+  - **Gym / Training:** Uses firmer midsoles (30+ HC) to preserve stability when lifting heavy weights.
+
+## Discovery 3: The 2017–2019 Vaporfly Adoption Surge
+
+- **Pre-Launch Situation (2015–2016):** Super-shoes were unpopular (0%) prior to commercials.
+- **Rapid Competitive Adoption (2017–2019):** Following the Vaporfly's introduction, adoption rose sharply across both Male and Female marathoners.
+- **Dashboard Implementation (app.R):** Visualized on the Overview tab (adoption_trend_plot) with interactive tooltips showing annual adoption percentages and sample counts.
+
+## Discovery 4: Marathon Finish Time Advantage
+
+- **Consistent Speed Gain:** Athletes racing in Vaporfly footwear record lower mean and median finish times compared to Traditional Runners.
+- **Gender:** Both Men and Women show a decrease in the finish-time distribution (plot_race_performance).
+
+## Discovery 5: Within-Runner Paired Improvements
+
+- **Controlling for Athlete Ability:** Grouping by match_name and gender isolates athletes observed in both traditional shoes and Nike Vaporflys (paired_runners).
+- **Majority Personal-Best Gains:** Most repeat athletes achieved a faster personal best (delta_min \< 0) after switching to the Vaporfly, confirming that performance gains are evident even for baseline talented athletes.
+- **Visualized in app.R:** Displayed in plot_paired_deltas with a vertical 0-minute  line.
+
+## Discovery 6: Geographic & Venue Variation
+
+- **Geographical Coverage (22 Venues):** Included major North American marathons including Boston, Chicago, New York City, Cal Intl Marathon,Houston, and Grandma's Marathon.
+- **Fast-Course Concentration:** Olympic-qualifier and flat championship courses exhibit the highest Vaporfly adoption shares (pct_vf).
+- **Interactive Leaflet Map (app.R):** Scales marker radius by sampled race volume and colors markers by Vaporfly adoption percentage.
+
+## Conclusions: Practical Implications
+
+- **For Marathoners:**
+  - Transitioning from firm low-stack runners to high-stack PEBA super-shoes (80%+ energy return) gives a noticeable advantage over 42.2 km.
+- **For Footwear Engineers:**
+  - Maximizing energy return requires pairing **max stack geometry (38–40 mm)** with **compliant, low-durometer foams (\<20 HC)** while keeping total shoe mass/weight low.
+
+## Conclusions: Recommendations
+
+- **Evaluate Shoes Using Lab Metrics:**
+  - Filter for energy_return_pct \>= 80% and high stack_to_weight ratios in the Data Explorer tab rather than relying solely on brands
+- **Rotate Footwear by Training Purpose:**
+  - Reserve soft, max-stack super-shoes for important races / use firmer, moderate-stack trainers for daily running
+
+## Live Portfolio Links & Summary
+
+- **GitHub Data & Code Repository:**
+  - <https://github.com/juseokoh/STAT440>
+- **Product 1 — Interactive Shiny Dashboard (app.R):**
+  - <https://juseokoh.shinyapps.io/footwear-portfolio/> 
+- **Product 2 — Quarto RevealJS Presentation (presentation.qmd):**
